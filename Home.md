@@ -5,7 +5,7 @@ Welcome to the esp-homekit-gosund-up111 wiki!
 
 These device come with a widely used firmware called tuya which is not compatible, with esp-homekit. We first need to convert the device. Conversion is a one time process. NOTE this conversion process is not easily reversible and will invalidate any warranty.
 
-You need to download the bootloader.bin file from here :- https://github.com/maccoylton/esp-homekit-gosund-up111/releases and use the tuna-convert utility to load this onot the device by placing it in the /files/ director and running tuna-convert. tuya-convert and it's instructions can be found here:- https://github.com/ct-Open-Source/tuya-convert
+You need to download the bootloader.bin file from here :- https://github.com/maccoylton/esp-homekit-gosund-up111/releases and use the tuna-convert utility to load this onto the device by placing it in the tuya-convert/files/ directory and running tuna-convert. tuya-convert and it's instructions can be found here:- https://github.com/ct-Open-Source/tuya-convert
 
 
  
@@ -17,7 +17,7 @@ The OTA mechanism was created by @HomeACessoryKid, if you want to know how it wo
 
 ## Installing firmware - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
-Once you have converted your device using tuy-conver and your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. It will be names something list samrtplug-XXXXXX. You will then be promoted with a configuration web page:-
+Once you have converted your device using tuya-convert and your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. It will be named something list samrtplug-XXXXXX. You will then be promoted with a configuration web page:-
 
 * select your WiFi by clicking on it
 * enter your WiFi password
